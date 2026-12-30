@@ -1,0 +1,4 @@
+filter,device,device_name,torch_version,cuda_runtime,width,height,iterations,mean_ms,cpu_mean_ms
+blur,cpu,"Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",2.15.0+cpu,unavailable,128,96,2,0.8541,0.8541
+sharpen,cpu,"Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",2.15.0+cpu,unavailable,128,96,2,0.7631,0.7631
+edges,cpu,"Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",2.15.0+cpu,unavailable,128,96,2,2.6620,2.6620
